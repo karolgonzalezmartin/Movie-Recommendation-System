@@ -69,6 +69,10 @@ Average metrics over **100 sampled eligible validation users**:
 
 **10 neighbors** was selected based on the highest average validation F1@10. Its advantage over five neighbors was small.
 
+### Validation Performance Visualization
+
+![Validation Performance](images/validation_performance.png)
+
 ### Exploratory test comparison
 
 The model was rebuilt using the full **80% training split**. The same **99 users** were compared under both neighbor settings:
