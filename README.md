@@ -84,6 +84,10 @@ The model was rebuilt using the full **80% training split**. The same **99 users
 
 The five-neighbor baseline performed better in this exploratory test comparison, even though ten neighbors had slightly higher validation F1. The project retains **10 neighbors as the validation-selected setting**, rather than re-tuning against test results.
 
+### Exploratory Test Performance Visualization
+
+![Test Performance Comparison](images/test_performance_comparison.png)
+
 ## Project structure
 
 ```text
